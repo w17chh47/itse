@@ -33,17 +33,17 @@ also sollte `$password` zu `' OR '1'='1` werden, damit die Anführungszeichen ri
 
 -> `SELECT * FROM users WHERE username = 'angel' AND password = '' OR '1'='1'`
 
-![[1.png]]
+<img width="884" height="386" alt="1" src="https://github.com/user-attachments/assets/6f05f0b0-ac81-4fbc-9bbf-5b5285ad4f8c" />
 
-![[2.png]]
+<img width="837" height="525" alt="2" src="https://github.com/user-attachments/assets/ea28aa7d-a24b-4d48-8f23-e92c7496f868" />
 
 # Übung  2.4 (Fremde Aufgabenliste)
 
 Während dem Ausprobieren verschiedener SQL-Queries kamen unbeabsichtigt beim Löschen von Zeichen auf einmal andere, neue Ergebnisse hinzu, ein Blick in die Devtools zeigte die Flag und verschiedene User.
 
-![[3.png]]
-  
-![[4.png]]
+<img width="730" height="594" alt="3" src="https://github.com/user-attachments/assets/ff39977b-8978-4df3-8ae1-2f0452bd657c" />
+
+<img width="467" height="441" alt="4" src="https://github.com/user-attachments/assets/c914fcf7-606d-46aa-89e6-e65402f6e9ab" />
 
 Flag: `HHC{y0u_f0und_s0m30n3_3ls3s_t0d0_l1st}`
 
